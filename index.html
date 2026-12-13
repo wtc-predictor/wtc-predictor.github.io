@@ -375,7 +375,7 @@ var NAMES={AUS:"Australia",ENG:"England",IND:"India",NZ:"New Zealand",SA:"South 
 // series is still to be played (e.g. AUS v BAN: BAN won the first, one left).
 var RAW=[
   ["AUS","ENG",5,"hhhha"],
-  ["AUS","NZ", 4,""],
+  ["AUS","NZ", 4,"d"],
   ["AUS","BAN",2,"ah"],
   ["ENG","IND",5,"hhaad"],
   ["ENG","PAK",3,"hhh"],
@@ -408,11 +408,11 @@ var BASE_PEN={ENG:14,PAK:8,WI:2};
 
 // bump whenever a result is locked in — GitHub Pages caches the page for ten
 // minutes, so this is how you tell a stale tab from a current one
-var UPDATED="2 December 2026";
+var UPDATED="13 December 2026";
 
 // Bump on every ship. build-artifact.js copies this into version.json, which
 // the page re-checks at runtime so a cached tab can tell it has gone stale.
-var BUILD="2026-12-02a";
+var BUILD="2026-12-13a";
 
 var SERIES=RAW.map(function(r,i){
   var s={id:i,home:r[0],away:r[1],n:r[2],slots:[],fixed:[],open:0},k,c,v;
