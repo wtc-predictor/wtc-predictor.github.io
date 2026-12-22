@@ -3,7 +3,7 @@
 A predictor for the World Test Championship: score the Tests still to be played
 and the points table redraws the qualification cut live.
 
-**Live page:** https://amit050689.github.io/wtc-qualifying-scenarios/
+**Live page:** https://wtc-predictor.github.io/
 
 ## How it works
 
